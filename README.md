@@ -16,3 +16,7 @@ CSV, TXT, DAT, TSV and other delimited text exports. Export machine data to CSV/
 
 ## Important
 Prototype: validate column mapping, units, specimen geometry, strain definitions, regression region and outputs against test standards. Peak stress is displayed by magnitude; sign conventions are not automatically corrected. The final data point is not verified fracture automatically.
+
+## Licence
+
+© 2026 AshifLabs. All rights reserved. See [LICENSE](LICENSE).
